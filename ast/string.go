@@ -6,8 +6,8 @@ import (
 	"regexp"
 	"strconv"
 
-	"github.com/arnodel/golua/luastrings"
-	"github.com/arnodel/golua/token"
+	"github.com/invowk/golua/luastrings"
+	"github.com/invowk/golua/token"
 )
 
 // String is a string literal.

@@ -8,7 +8,7 @@ import (
 	"sync"
 	"weak"
 
-	"github.com/arnodel/golua/runtime/internal/luagc"
+	"github.com/invowk/golua/runtime/internal/luagc"
 )
 
 func init() {

@@ -4,10 +4,10 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/arnodel/golua/lib"
-	"github.com/arnodel/golua/luatesting"
+	"github.com/invowk/golua/lib"
+	"github.com/invowk/golua/luatesting"
 
-	rt "github.com/arnodel/golua/runtime"
+	rt "github.com/invowk/golua/runtime"
 )
 
 func TestRunLuaTest(t *testing.T) {

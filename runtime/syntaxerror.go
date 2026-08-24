@@ -4,8 +4,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/arnodel/golua/parsing"
-	"github.com/arnodel/golua/token"
+	"github.com/invowk/golua/parsing"
+	"github.com/invowk/golua/token"
 )
 
 // A SyntaxError is a lua syntax error.

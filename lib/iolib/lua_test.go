@@ -3,8 +3,8 @@ package iolib_test
 import (
 	"testing"
 
-	"github.com/arnodel/golua/lib"
-	"github.com/arnodel/golua/luatesting"
+	"github.com/invowk/golua/lib"
+	"github.com/invowk/golua/luatesting"
 )
 
 func TestIoLib(t *testing.T) {

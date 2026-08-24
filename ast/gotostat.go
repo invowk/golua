@@ -1,7 +1,7 @@
 package ast
 
 import (
-	"github.com/arnodel/golua/token"
+	"github.com/invowk/golua/token"
 )
 
 // GotoStat is a statement node representing a goto statement.

@@ -1,19 +1,19 @@
 package lib
 
 import (
-	"github.com/arnodel/golua/lib/base"
-	"github.com/arnodel/golua/lib/coroutine"
-	"github.com/arnodel/golua/lib/debuglib"
-	"github.com/arnodel/golua/lib/golib"
-	"github.com/arnodel/golua/lib/iolib"
-	"github.com/arnodel/golua/lib/mathlib"
-	"github.com/arnodel/golua/lib/oslib"
-	"github.com/arnodel/golua/lib/packagelib"
-	"github.com/arnodel/golua/lib/runtimelib"
-	"github.com/arnodel/golua/lib/stringlib"
-	"github.com/arnodel/golua/lib/tablelib"
-	"github.com/arnodel/golua/lib/utf8lib"
-	rt "github.com/arnodel/golua/runtime"
+	"github.com/invowk/golua/lib/base"
+	"github.com/invowk/golua/lib/coroutine"
+	"github.com/invowk/golua/lib/debuglib"
+	"github.com/invowk/golua/lib/golib"
+	"github.com/invowk/golua/lib/iolib"
+	"github.com/invowk/golua/lib/mathlib"
+	"github.com/invowk/golua/lib/oslib"
+	"github.com/invowk/golua/lib/packagelib"
+	"github.com/invowk/golua/lib/runtimelib"
+	"github.com/invowk/golua/lib/stringlib"
+	"github.com/invowk/golua/lib/tablelib"
+	"github.com/invowk/golua/lib/utf8lib"
+	rt "github.com/invowk/golua/runtime"
 )
 
 func LoadLibs(r *rt.Runtime, loaders ...packagelib.Loader) func() {

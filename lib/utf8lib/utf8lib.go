@@ -6,9 +6,9 @@ import (
 	"math"
 	"unicode/utf8"
 
-	"github.com/arnodel/golua/lib/packagelib"
-	"github.com/arnodel/golua/luastrings"
-	rt "github.com/arnodel/golua/runtime"
+	"github.com/invowk/golua/lib/packagelib"
+	"github.com/invowk/golua/luastrings"
+	rt "github.com/invowk/golua/runtime"
 )
 
 // LibLoader can load the utf8 lib.

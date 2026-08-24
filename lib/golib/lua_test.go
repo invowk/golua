@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/arnodel/golua/lib"
-	"github.com/arnodel/golua/lib/golib"
-	"github.com/arnodel/golua/luatesting"
-	rt "github.com/arnodel/golua/runtime"
+	"github.com/invowk/golua/lib"
+	"github.com/invowk/golua/lib/golib"
+	"github.com/invowk/golua/luatesting"
+	rt "github.com/invowk/golua/runtime"
 )
 
 type TestStruct struct {

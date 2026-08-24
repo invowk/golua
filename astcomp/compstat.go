@@ -1,9 +1,9 @@
 package astcomp
 
 import (
-	"github.com/arnodel/golua/ast"
-	"github.com/arnodel/golua/ir"
-	"github.com/arnodel/golua/ops"
+	"github.com/invowk/golua/ast"
+	"github.com/invowk/golua/ir"
+	"github.com/invowk/golua/ops"
 )
 
 const globalAttribError = "only <const> is allowed for global declarations"

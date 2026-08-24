@@ -10,12 +10,12 @@ import (
 	"os"
 	"strings"
 
-	"github.com/arnodel/golua/ast"
-	"github.com/arnodel/golua/lib"
-	"github.com/arnodel/golua/lib/base"
-	"github.com/arnodel/golua/lib/debuglib"
-	"github.com/arnodel/golua/lib/iolib"
-	rt "github.com/arnodel/golua/runtime"
+	"github.com/invowk/golua/ast"
+	"github.com/invowk/golua/lib"
+	"github.com/invowk/golua/lib/base"
+	"github.com/invowk/golua/lib/debuglib"
+	"github.com/invowk/golua/lib/iolib"
+	rt "github.com/invowk/golua/runtime"
 )
 
 type luaCmd struct {

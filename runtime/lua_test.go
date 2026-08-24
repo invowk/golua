@@ -5,9 +5,9 @@ import (
 	"io"
 	"testing"
 
-	"github.com/arnodel/golua/lib"
-	"github.com/arnodel/golua/luatesting"
-	rt "github.com/arnodel/golua/runtime"
+	"github.com/invowk/golua/lib"
+	"github.com/invowk/golua/luatesting"
+	rt "github.com/invowk/golua/runtime"
 )
 
 func TestRuntime(t *testing.T) {

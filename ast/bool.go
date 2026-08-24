@@ -1,7 +1,7 @@
 package ast
 
 import (
-	"github.com/arnodel/golua/token"
+	"github.com/invowk/golua/token"
 )
 
 // Bool is an expression node representing a boolean literal.

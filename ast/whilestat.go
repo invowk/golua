@@ -1,7 +1,7 @@
 package ast
 
 import (
-	"github.com/arnodel/golua/token"
+	"github.com/invowk/golua/token"
 )
 
 // WhileStat represents a while / end statement

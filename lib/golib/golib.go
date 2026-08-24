@@ -6,9 +6,9 @@ import (
 	"os"
 	"path"
 
-	"github.com/arnodel/golua/lib/golib/goimports"
-	"github.com/arnodel/golua/lib/packagelib"
-	rt "github.com/arnodel/golua/runtime"
+	"github.com/invowk/golua/lib/golib/goimports"
+	"github.com/invowk/golua/lib/packagelib"
+	rt "github.com/invowk/golua/runtime"
 )
 
 // LibLoader loads this library.

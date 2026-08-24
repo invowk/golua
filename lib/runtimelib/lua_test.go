@@ -6,8 +6,8 @@ package runtimelib_test
 import (
 	"testing"
 
-	"github.com/arnodel/golua/lib"
-	"github.com/arnodel/golua/luatesting"
+	"github.com/invowk/golua/lib"
+	"github.com/invowk/golua/luatesting"
 )
 
 func TestRuntimeLib(t *testing.T) {

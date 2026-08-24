@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"unsafe"
 
-	"github.com/arnodel/golua/lib/base"
-	rt "github.com/arnodel/golua/runtime"
+	"github.com/invowk/golua/lib/base"
+	rt "github.com/invowk/golua/runtime"
 )
 
 func format(t *rt.Thread, c *rt.GoCont) (rt.Cont, error) {

@@ -7,8 +7,8 @@ import (
 	"math"
 	"math/rand"
 
-	"github.com/arnodel/golua/lib/packagelib"
-	rt "github.com/arnodel/golua/runtime"
+	"github.com/invowk/golua/lib/packagelib"
+	rt "github.com/invowk/golua/runtime"
 )
 
 type mathKeyType struct{}

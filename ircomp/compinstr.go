@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/arnodel/golua/code"
-	"github.com/arnodel/golua/ir"
-	"github.com/arnodel/golua/ops"
+	"github.com/invowk/golua/code"
+	"github.com/invowk/golua/ir"
+	"github.com/invowk/golua/ops"
 )
 
 type instrCompiler struct {

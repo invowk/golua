@@ -7,7 +7,7 @@ import (
 	"math"
 	"unsafe"
 
-	rt "github.com/arnodel/golua/runtime"
+	rt "github.com/invowk/golua/runtime"
 )
 
 type unpacker struct {

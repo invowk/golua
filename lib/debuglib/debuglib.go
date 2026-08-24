@@ -4,8 +4,8 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/arnodel/golua/lib/packagelib"
-	rt "github.com/arnodel/golua/runtime"
+	"github.com/invowk/golua/lib/packagelib"
+	rt "github.com/invowk/golua/runtime"
 )
 
 // LibLoader can load the debug lib.

@@ -3,7 +3,7 @@ package ir
 import (
 	"fmt"
 
-	"github.com/arnodel/golua/ops"
+	"github.com/invowk/golua/ops"
 )
 
 type Name string

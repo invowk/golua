@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"unsafe"
 
-	"github.com/arnodel/golua/luastrings"
-	rt "github.com/arnodel/golua/runtime"
+	"github.com/invowk/golua/luastrings"
+	rt "github.com/invowk/golua/runtime"
 )
 
 /*

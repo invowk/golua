@@ -6,7 +6,7 @@ import (
 	"regexp"
 	"strings"
 
-	rt "github.com/arnodel/golua/runtime"
+	rt "github.com/invowk/golua/runtime"
 )
 
 var configPtn = regexp.MustCompile(`^-- config: *([a-z]+(?:,[a-z]+)*) *[\n\r]`)

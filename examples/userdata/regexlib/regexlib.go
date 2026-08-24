@@ -12,8 +12,8 @@ import (
 	"fmt"
 	"regexp"
 
-	"github.com/arnodel/golua/lib/packagelib"
-	rt "github.com/arnodel/golua/runtime"
+	"github.com/invowk/golua/lib/packagelib"
+	rt "github.com/invowk/golua/runtime"
 )
 
 var regexMetaKey = rt.StringValue("regexMeta")

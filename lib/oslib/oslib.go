@@ -8,9 +8,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/arnodel/golua/lib/packagelib"
-	rt "github.com/arnodel/golua/runtime"
-	"github.com/arnodel/golua/safeio"
+	"github.com/invowk/golua/lib/packagelib"
+	rt "github.com/invowk/golua/runtime"
+	"github.com/invowk/golua/safeio"
 	"github.com/arnodel/strftime"
 )
 
